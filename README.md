@@ -12,10 +12,12 @@ I secure and troubleshoot enterprise networks. I spent over 2 year in **Palo Alt
 |---|---|
 | **Network Security** | Palo Alto NGFW (PAN-OS, Panorama), security & NAT policies, App-ID, GlobalProtect, IPsec VPN, SSL decryption |
 | **Networking** | TCP/IP, OSPF, BGP, VLANs, STP, DHCP, DNS, packet analysis (Wireshark, tcpdump) |
+| **Data Center** | EVPN/VXLAN leaf-spine, route reflectors, ECMP, PIM-SM multicast, IGMP, QoS (DSCP, priority queuing), FRRouting |
+| **Identity & Zero Trust** | Keycloak, OIDC with PKCE, MFA (TOTP), identity-aware proxy (oauth2-proxy), per-app access policy |
 | **Cloud Networking** | AWS VPC, Security Groups, NACLs, Transit Gateway, Site-to-Site VPN, Terraform |
 | **Containers & Kubernetes** | Docker, Kubernetes, NetworkPolicies, RBAC, Pod Security, API audit logging |
 | **Security Operations** | SIEM detections (Splunk SPL, KQL, Sigma), EDR alert triage, incident response, MITRE ATT&CK |
-| **Automation & Linux** | Python (Netmiko), Bash, Linux administration |
+| **Automation & Testing** | Python (Netmiko, pytest), Batfish, Jinja2, config drift detection, GitHub Actions CI, Bash, Linux administration |
 
 <p>
   <img src="https://img.shields.io/badge/Palo_Alto_Networks-FA582D?style=flat&logo=paloaltonetworks&logoColor=white" />
@@ -26,6 +28,8 @@ I secure and troubleshoot enterprise networks. I spent over 2 year in **Palo Alt
   <img src="https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
 </p>
 
@@ -35,7 +39,11 @@ I secure and troubleshoot enterprise networks. I spent over 2 year in **Palo Alt
 
 | Project | What it shows |
 |---|---|
-| [**kubernetes-siem-edr-lab**](https://github.com/princewillsmith/kubernetes-siem-edr-lab) | ⭐ Local SOC on Docker: kind Kubernetes + Falco eBPF EDR + Grafana Loki SIEM, attack simulation, 5 verified alert rules |
+| [**evpn-vxlan-fabric-lab**](https://github.com/princewillsmith/evpn-vxlan-fabric-lab) | ⭐ EVPN/VXLAN leaf-spine fabric in FRR with PIM-SM multicast and QoS. 17 Python tests in CI, plus a broadcast storm and a multicast black hole traced to root cause |
+| [**netdevops-pipeline-lab**](https://github.com/princewillsmith/netdevops-pipeline-lab) | ⭐ Network changes as code: YAML source of truth, Batfish pre-deploy checks that block bad changes, frr-reload deploy, drift detection. 25 tests in CI |
+| [**zero-trust-access-lab**](https://github.com/princewillsmith/zero-trust-access-lab) | ⭐ Keycloak OIDC with MFA, oauth2-proxy and per-app group policy, plus four identity break/fix drills. 17 tests in CI |
+| [**k8s-gpu-platform-lab**](https://github.com/princewillsmith/k8s-gpu-platform-lab) | Multi-tenant Kubernetes with a tainted GPU node pool, quotas, RBAC, Prometheus/Grafana alerts, incident drills and postmortems |
+| [**kubernetes-siem-edr-lab**](https://github.com/princewillsmith/kubernetes-siem-edr-lab) | Local SOC on Docker: kind Kubernetes + Falco eBPF EDR + Grafana Loki SIEM, attack simulation, 5 verified alert rules |
 | [**network-engineer-labs**](https://github.com/princewillsmith/network-engineer-labs) | Routing & switching notes and a Palo Alto CLI cheat sheet (packet-diag, IPsec, GlobalProtect), plus interview notes |
 | [**aws-networking-labs**](https://github.com/princewillsmith/aws-networking-labs) | VPC design, SGs vs NACLs, Transit Gateway segmentation, IPsec + BGP VPN to Palo Alto |
 | [**terraform-labs**](https://github.com/princewillsmith/terraform-labs) | Secure two-tier AWS VPC as code: bastion, private app, flow logs, IMDSv2 |
